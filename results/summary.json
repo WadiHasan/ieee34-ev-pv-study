@@ -1,0 +1,82 @@
+{
+  "customers_assumed": 884,
+  "published_check_890": {
+    "890.1": 0.9178,
+    "890.2": 0.9248,
+    "890.3": 0.9178
+  },
+  "hosting": [
+    {
+      "study": "EV",
+      "case": "Uncontrolled",
+      "hosting": 50,
+      "unit": "EVs",
+      "pct_customers": 5.7,
+      "limited_by": "under-voltage at 890 (0.948 pu, 18:00)"
+    },
+    {
+      "study": "EV",
+      "case": "TOU timer (11 pm)",
+      "hosting": 150,
+      "unit": "EVs",
+      "pct_customers": 17.0,
+      "limited_by": "under-voltage at 890 (0.940 pu, 23:00)"
+    },
+    {
+      "study": "EV",
+      "case": "Managed (11 pm-7 am)",
+      "hosting": 750,
+      "unit": "EVs",
+      "pct_customers": 84.8,
+      "limited_by": "under-voltage at 890 (0.949 pu, 05:30)"
+    },
+    {
+      "study": "EV",
+      "case": "Uncontrolled + 4.16 kV regulator",
+      "hosting": 200,
+      "unit": "EVs",
+      "pct_customers": 22.6,
+      "limited_by": "over-voltage at 832 (1.052 pu, 19:15)"
+    },
+    {
+      "study": "PV",
+      "case": "Unity power factor",
+      "hosting": 300.0,
+      "unit": "kW",
+      "pct_customers": 17.0,
+      "limited_by": "over-voltage at 808 (1.051 pu, 13:15)"
+    },
+    {
+      "study": "PV",
+      "case": "Volt-var (IEEE 1547)",
+      "hosting": 300.0,
+      "unit": "kW",
+      "pct_customers": 17.0,
+      "limited_by": "over-voltage at 808 (1.051 pu, 13:30)"
+    },
+    {
+      "study": "PV",
+      "case": "Fixed PF 0.90 absorbing",
+      "hosting": 400.0,
+      "unit": "kW",
+      "pct_customers": 22.6,
+      "limited_by": "over-voltage at 808 (1.051 pu, 14:00)"
+    },
+    {
+      "study": "PV",
+      "case": "Capacitors switched off",
+      "hosting": 600.0,
+      "unit": "kW",
+      "pct_customers": 33.9,
+      "limited_by": "over-voltage at 890 (1.052 pu, 13:15)"
+    },
+    {
+      "study": "PV",
+      "case": "Substation at 1.03 pu",
+      "hosting": 700.0,
+      "unit": "kW",
+      "pct_customers": 39.6,
+      "limited_by": "over-voltage at 890 (1.051 pu, 13:15)"
+    }
+  ]
+}

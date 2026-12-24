@@ -1,0 +1,10 @@
+study,case,hosting,unit,pct_customers,limited_by
+EV,Uncontrolled,50,EVs,5.7,"under-voltage at 890 (0.948 pu, 18:00)"
+EV,TOU timer (11 pm),150,EVs,17.0,"under-voltage at 890 (0.940 pu, 23:00)"
+EV,Managed (11 pm-7 am),750,EVs,84.8,"under-voltage at 890 (0.949 pu, 05:30)"
+EV,Uncontrolled + 4.16 kV regulator,200,EVs,22.6,"over-voltage at 832 (1.052 pu, 19:15)"
+PV,Unity power factor,300.0,kW,17.0,"over-voltage at 808 (1.051 pu, 13:15)"
+PV,Volt-var (IEEE 1547),300.0,kW,17.0,"over-voltage at 808 (1.051 pu, 13:30)"
+PV,Fixed PF 0.90 absorbing,400.0,kW,22.6,"over-voltage at 808 (1.051 pu, 14:00)"
+PV,Capacitors switched off,600.0,kW,33.9,"over-voltage at 890 (1.052 pu, 13:15)"
+PV,Substation at 1.03 pu,700.0,kW,39.6,"over-voltage at 890 (1.051 pu, 13:15)"
